@@ -1,0 +1,39 @@
+{
+  "name": "project-memory",
+  "version": "0.1.0",
+  "description": "An Agent Skill for repository-scoped behavioral memory with ownership indexing and drift checks.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumarea/project-memory.git"
+  },
+  "homepage": "https://github.com/yumarea/project-memory#readme",
+  "bugs": {
+    "url": "https://github.com/yumarea/project-memory/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "project-memory",
+    "knowledge-base",
+    "drift-detection",
+    "codex",
+    "claude-code",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "assets/memory-index.json",
+    "assets/module-memory-template.md",
+    "references/aicg.md",
+    "references/workflow.md"
+  ]
+}
