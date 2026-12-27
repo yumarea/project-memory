@@ -22,9 +22,9 @@ git clone https://github.com/yumarea/project-memory.git ~/.codex/skills/project-
 Or via npm:
 
 ```sh
-npm install --save-dev project-memory
+npm install --save-dev aicg-project-memory
 mkdir -p .agents/skills
-cp -R node_modules/project-memory .agents/skills/project-memory
+cp -R node_modules/aicg-project-memory .agents/skills/project-memory
 ```
 
 The standalone [workflow](references/workflow.md) and [templates](assets/module-memory-template.md) require no CLI. Inside an AICG-governed project, use the [optional AICG integration](references/aicg.md).

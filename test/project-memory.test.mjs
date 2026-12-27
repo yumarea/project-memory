@@ -28,7 +28,7 @@ function resolveRelativeLinks(markdown, baseFile) {
 
 test('package manifest ships every allowlisted file', () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
-  assert.equal(pkg.name, 'project-memory');
+  assert.equal(pkg.name, 'aicg-project-memory');
   assert.equal(pkg.license, 'Apache-2.0');
   for (const relative of pkg.files) {
     assert.ok(fs.existsSync(path.join(ROOT, relative)), `missing file: ${relative}`);

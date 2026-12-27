@@ -1,5 +1,5 @@
 {
-  "name": "project-memory",
+  "name": "aicg-project-memory",
   "version": "0.1.0",
   "description": "An Agent Skill for repository-scoped behavioral memory with ownership indexing and drift checks.",
   "type": "module",
@@ -35,5 +35,9 @@
     "assets/module-memory-template.md",
     "references/aicg.md",
     "references/workflow.md"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }
