@@ -1,7 +1,7 @@
 {
   "name": "aicg-project-memory",
-  "version": "0.1.0",
-  "description": "An Agent Skill for repository-scoped behavioral memory with ownership indexing and drift checks.",
+  "version": "0.1.1",
+  "description": "An Agent Skill for documenting how modules and APIs behave, linking each rule to source code and tests, and spotting outdated documentation.",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -19,7 +19,13 @@
     "drift-detection",
     "codex",
     "claude-code",
-    "cursor"
+    "cursor",
+    "aicg",
+    "api-contracts",
+    "code-documentation",
+    "module-ownership",
+    "software-maintenance",
+    "technical-documentation"
   ],
   "engines": {
     "node": ">=22"
